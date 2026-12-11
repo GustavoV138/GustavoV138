@@ -14,7 +14,7 @@
 
 ## 👋 Sobre mim
 
-Oi! Sou o **João Gustavo Vieira dos Santos**, desenvolvedor backend júnior, formado em **Análise e Desenvolvimento de Sistemas** (UNOPAR), com foco em **Java e Spring Boot**.
+Oi! Sou o **João Gustavo Vieira dos Santos**, desenvolvedor backend júnior, formado em **Análise e Desenvolvimento de Sistemas**, com foco em **Java e Spring Boot**.
 
 - 🔧 Construo **APIs REST** com PostgreSQL e organizo o código em camadas (Controller, Service e Repository).
 - 📱 Fui além do backend: criei um **app Android em Kotlin** para consumir uma das minhas próprias APIs.
