@@ -64,7 +64,7 @@ Oi! Sou o **João Gustavo Vieira dos Santos**, desenvolvedor backend júnior, fo
 
 | Projeto | Stack | O que faz |
 |---|---|---|
-| **Catálogo de Confeitaria** (Fullstack) | Java, Spring Boot, PostgreSQL, Kotlin, Jetpack Compose | API REST com CRUD completo de produtos e app Android nativo (MVVM) que a consome via Retrofit, com busca em tempo real, confirmação antes de excluir e compartilhamento no WhatsApp. |
+| [!**Catálogo de Confeitaria**](https://github.com/GustavoV138/MV-Confeitaria-Catalog-App) (Fullstack) | Java, Spring Boot, PostgreSQL, Kotlin, Jetpack Compose | API REST com CRUD completo de produtos e app Android nativo (MVVM) que a consome via Retrofit, com busca em tempo real, confirmação antes de excluir e compartilhamento no WhatsApp. |
 | **Mini CRM** | Java 21, Spring Boot, Spring Data JPA, H2 | API REST para cadastro de clientes e seus contatos (e-mail, telefone), com relacionamento um-para-muitos. |
 | **API Bancária com PIX** | Java 21, Spring Boot, Spring Data JPA, Bean Validation, H2 | Simula abertura de contas e transferências PIX, validando valor e saldo, com registro de operações e extrato. |
 | **API de Gestão de Beneficiários de Plano de Saúde** | Java 17, Spring Boot 3, Spring Data JPA | Desafio técnico de vaga júnior: CRUD de beneficiários com seus documentos. |
